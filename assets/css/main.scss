@@ -42,4 +42,36 @@ $text-color: #333333;
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+/* =================================
+   CUSTOM WEBSITE BACKGROUND COLORS
+   ================================= */
+
+/* Overall page background */
+html,
+body {
+    background-color: #f0f2f5 !important;
+}
+
+/* Main content */
+#main,
+.initial-content,
+.page,
+.archive {
+    background-color: #f0f2f5 !important;
+}
+
+/* Main content wrapper */
+#main .page__inner-wrap {
+    background-color: #f0f2f5 !important;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #f0f2f5 !important;
+}
+
+/* Navigation */
+.masthead {
+    background-color: #ffffff !important;
+}
 
