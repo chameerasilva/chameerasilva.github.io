@@ -74,4 +74,19 @@ body {
 .masthead {
     background-color: #ffffff !important;
 }
+/* Increase sidebar profile image size */
+.author__avatar {
+    width: 200px !important;
+    height: 200px !important;
+    max-width: 200px !important;
+    margin: 0 auto 15px !important;
+}
 
+.author__avatar img {
+    width: 200px !important;
+    height: 200px !important;
+    max-width: 200px !important;
+    max-height: 200px !important;
+    object-fit: cover;
+    border-radius: 50% !important;
+}
