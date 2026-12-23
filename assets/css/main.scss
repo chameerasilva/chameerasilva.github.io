@@ -1,4 +1,5 @@
-
+---
+---
 
 /*
  *    Minimal Mistakes Jekyll Theme
@@ -39,10 +40,9 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
-/* Increase sidebar profile image qsize */
+/* Increase sidebar profile image size */
 .author__avatar {
     width: 200px !important;
-    height: 200px !important;
     max-width: 200px !important;
     margin: 0 auto 15px !important;
 }
