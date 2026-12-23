@@ -9,17 +9,7 @@
  *  - https://twitter.com/mmistakes
  *
 */
-.author__avatar {
-    width: 200px;
 
-    img {
-        max-width: 200px;
-        border-radius: 50%;
-    }
-}
-.author__avatar img {
-    border-radius: 0 !important;
-}
 @import "vendor/breakpoint/breakpoint"; // media query mixins
 @import "variables";
 @import "mixins";
@@ -49,3 +39,19 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+/* Increase sidebar profile image size */
+.author__avatar {
+    width: 200px !important;
+    height: 200px !important;
+    max-width: 200px !important;
+    margin: 0 auto 15px !important;
+}
+
+.author__avatar img {
+    width: 200px !important;
+    height: 200px !important;
+    max-width: 200px !important;
+    max-height: 200px !important;
+    object-fit: cover;
+    border-radius: 50% !important;
+}
