@@ -11,15 +11,11 @@ header:
   overlay_image: banner1.jpg
   actions:
   caption: ""
-excerpt: "Postdoctoral Research Scientist <br/> Lamont Doherty Earth Observatory<br/> Columbia University"
+excerpt: "Postdoctoral Research Scientist <br/> Lamont-Doherty Earth Observatory, Columbia University"
 ---
 
 About me
 ======
-
-
-Research
---------
 
 I am a PhD student in computational geodynamics, developing computer models to study how Earth and other planets deform through time. My dissertation research focuses on continental rifting, a fundamental process that shapes continents, creates new ocean basins, and influences Earth’s long-term evolution. Using the open-source ASPECT code and high-performance computing, I build numerical models to explore how temporal variations in plate boundary forces and thermal mantle plumes control the initiation, evolution, and ultimate outcome of rifting.
 
