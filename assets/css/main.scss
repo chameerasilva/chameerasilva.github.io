@@ -39,19 +39,23 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
-/* Increase sidebar profile image size */
+/* Larger sidebar profile image */
+
 .author__avatar {
-    width: 200px !important;
-    height: 200px !important;
-    max-width: 200px !important;
-    margin: 0 auto 15px !important;
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    text-align: center !important;
+    margin-bottom: 15px !important;
 }
 
 .author__avatar img {
+    display: block !important;
     width: 200px !important;
     height: 200px !important;
     max-width: 200px !important;
     max-height: 200px !important;
-    object-fit: cover;
+    object-fit: cover !important;
     border-radius: 50% !important;
+    margin: 0 auto !important;
 }
