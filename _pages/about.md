@@ -11,7 +11,7 @@ header:
   overlay_image: banner1.jpg
   actions:
   caption: ""
-excerpt: "PhD Candidate, Center for Earthquake Research and Information<br/> The University of Memphis"
+excerpt: "Postdoctoral Research Scientist <br/> Lamont Doherty Earth Observatory<br/> Columbia University"
 ---
 
 About me
